@@ -1,0 +1,4 @@
+chain	resi	resn	count_in_topk
+B	51	ARG	6
+B	70	ARG	5
+B	54	ARG	4

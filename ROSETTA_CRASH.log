@@ -1,0 +1,44 @@
+##############################################################################################################
+#
+# Rosetta crash log. Please submit the contents of this file to http://crash.rosettacommons.org/
+# or use the script Rosetta/main/source/scripts/python/public/report_crashes.py
+#
+
+[START_CRASH_REPORT]
+[ROSETTA_VERSION]: 2025.37+release.df75a9c
+[COMMIT_DATE]: 2025-09-09T20:16:19.418486
+[APPLICATION]: /Users/cafi/Library/Rosetta/main/source/build/src/release/macos/26.2/64/arm/clang/17.0/default/FlexPepDocking.default.macosclangrelease
+[MODE]: Release
+[EXTRAS]: default
+[OS]: Apple Mac OS X
+[COMPILER]: Clang version "17.0.0 (clang-1700.6.3.2)"
+[STDLIB]: libc++ version 200100
+[START_OPTIONS]
+ -in:path:database=/Users/cafi/Library/Rosetta/main/database/ -in:file:s=/Users/cafi/Lab/xiaoting/docking_runs/starting_complexes/WT_pep21/COPA_MOUSE_T777_WT_pep21_767-787.start001.pdb -out:overwrite -out:nstruct=50 -out:file:scorefile=/Users/cafi/Lab/xiaoting/docking_runs/scorefiles/WT_pep21/COPA_MOUSE_T777_WT_pep21_767-787.start001.sc -out:path:pdb=/Users/cafi/Lab/xiaoting/docking_runs/flexpepdock_decoys/WT_pep21/COPA_MOUSE_T777_WT_pep21_767-787.start001/ -packing:use_input_sc -packing:ex1 -packing:ex2aro -flexPepDocking:peptide_chain=X -flexPepDocking:pep_refine
+
+[END_OPTIONS]
+
+[START_BACKTRACE]: RAW_LIBC
+1   libutility.dylib                    0x000000010b482924 utility::signal_handler(int) + 300
+2   libsystem_platform.dylib            0x0000000189cf3744 _sigtramp + 56
+3   libcore.2.dylib                     0x000000010ad1e428 core::conformation::build_polymer_edge(core::kinematics::Edge const&, utility::vector1<std::__1::shared_ptr<core::conformation::Residue const>, std::__1::allocator<std::__1::shared_ptr<core::conformation::Residue const>>> const&, core::id::AtomID_Map<std::__1::shared_ptr<core::kinematics::tree::Atom>>&) + 264
+4   libcore.2.dylib                     0x000000010ad1df10 core::conformation::build_tree(core::kinematics::FoldTree const&, utility::vector1<std::__1::shared_ptr<core::conformation::Residue const>, std::__1::allocator<std::__1::shared_ptr<core::conformation::Residue const>>> const&, core::id::AtomID_Map<std::__1::shared_ptr<core::kinematics::tree::Atom>>&) + 328
+5   libcore.2.dylib                     0x000000010ace20b4 core::conformation::Conformation::setup_atom_tree() + 80
+6   libprotocols_c.6.dylib              0x0000000102d65a40 protocols::flexpep_docking::FlexPepDockingProtocol::setup_foldtree(core::pose::Pose&) + 2296
+7   libprotocols_c.6.dylib              0x0000000102d6c648 protocols::flexpep_docking::FlexPepDockingProtocol::apply(core::pose::Pose&) + 1072
+8   libprotocols.1.dylib                0x0000000107ddd620 protocols::jd2::JobDistributor::run_one_job(std::__1::shared_ptr<protocols::moves::Mover>&, long, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>&, unsigned long&, unsigned long&, bool) + 6532
+9   libprotocols.1.dylib                0x0000000107ddaf08 protocols::jd2::JobDistributor::go_main(std::__1::shared_ptr<protocols::moves::Mover>) + 128
+10  libprotocols.1.dylib                0x0000000107dd5a40 protocols::jd2::FileSystemJobDistributor::go(std::__1::shared_ptr<protocols::moves::Mover>) + 72
+11  FlexPepDocking.default.macosclangre 0x0000000102b80af8 main + 1292
+12  dyld                                0x0000000189921d54 start + 7184
+
+[END_BACKTRACE]
+
+[FILE]: SIGSEGV
+[LINE]: 11
+[START_MESSAGE]
+Segmentation Fault
+
+[END_MESSAGE]
+[END_CRASH_REPORT]
+

@@ -1,0 +1,12 @@
+##gff-version 3
+# sp|Q8VC90|ZDH12_MOUSE Length: 267
+# sp|Q8VC90|ZDH12_MOUSE Number of predicted TMRs: 4
+sp|Q8VC90|ZDH12_MOUSE	inside	1	11				
+sp|Q8VC90|ZDH12_MOUSE	TMhelix	12	30				
+sp|Q8VC90|ZDH12_MOUSE	outside	31	43				
+sp|Q8VC90|ZDH12_MOUSE	TMhelix	44	67				
+sp|Q8VC90|ZDH12_MOUSE	inside	68	140				
+sp|Q8VC90|ZDH12_MOUSE	TMhelix	141	161				
+sp|Q8VC90|ZDH12_MOUSE	outside	162	178				
+sp|Q8VC90|ZDH12_MOUSE	TMhelix	179	199				
+sp|Q8VC90|ZDH12_MOUSE	inside	200	267				
